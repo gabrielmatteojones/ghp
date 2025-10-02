@@ -1,8 +1,11 @@
 - title: About
   url: /about.html
 
-- title: Source
-  url: https://github.com/patdryburgh/hitchens
+- title: Progetti
+  url: /progetti/
 
-- title: Designer
-  url: http://patdryburgh.com
+- title: Portfolio
+  url: /portfolio/
+
+- title: fi25
+  url: /fi25/
